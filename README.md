@@ -15,18 +15,8 @@ The objective was to recreate the official La Pazza Gioia restaurant website usi
 - **HTML5** — Page structure and semantic elements
 - **CSS3** — Layout, styling and responsive design
 
-## Pages
-
-- Home
-- About
-- Menu
-- Gallery
-- Catering
-- Takeaway
-- Contact
-
 ## Project status
 
-Completed as an educational front-end development exercise.
+Completed as an educational front-end development project.
 
 *This project is intended for educational purposes only and is not affiliated with the restaurant.*
