@@ -223,7 +223,6 @@ label.meal-hamburger {
     justify-content: space-between;
     align-items: center;
     cursor: pointer;
-    position: relative;
     padding: 10px 0;
 }
 
