@@ -492,9 +492,7 @@ label.meal-hamburger {
 **********************/
 
 @media (max-width: 800px) {
-    #nav-largeScreen,
-    #menu-toggle,
-    .menu
+    #nav-largeScreen
     {
         display: none;
     }
@@ -507,6 +505,9 @@ label.meal-hamburger {
         height: 60px;
         position: relative;
         top: 12px;
+    }
+    #menu-toggle {
+        display: none;
     }
     .line {
         position: absolute;
@@ -524,10 +525,6 @@ label.meal-hamburger {
     .line:nth-child(3) {
         top: 36px;
     }
-    #menu-toggle:checked ~ .menu {
-        display: block;
-        cursor: pointer;
-    }
     #nav-mobile:has(#menu-toggle:checked) .line:nth-child(1) {
         transform: translateY(12px) rotate(45deg);
     }
@@ -541,8 +538,12 @@ label.meal-hamburger {
     body:has(#menu-toggle:checked) {
         overflow: hidden;
     }
-    header:has(#menu-toggle:checked) .menu{
+    header:has(#menu-toggle:checked) #nav-largeScreen {
+        display: block;
+    }
+    header:has(#menu-toggle:checked) #nav-largeScreen ul {
         height: 100vh;
+        display: block;
         text-align: center;
         align-content: center;
         background-color: #C7BAAE;
@@ -550,7 +551,7 @@ label.meal-hamburger {
         width: 100%;
         inset: 0;
     }
-    #menu-toggle:checked ~ .menu li {
+    header:has(#menu-toggle:checked) #nav-largeScreen ul li {
         margin: 20px;
         font-size: 24px;
     }
@@ -563,7 +564,6 @@ label.meal-hamburger {
         position: relative;
         z-index: 1001;
     }
-
     #book-small-screen {
         display: flex;
         border: 2px solid rgb(245, 243, 237);
