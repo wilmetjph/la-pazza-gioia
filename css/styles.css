@@ -184,7 +184,8 @@ footer button {
     padding-top: 20px;
 }
 
-#menu {
+#menu,
+#menu-layout {
     min-height: 900px;
     background-color: rgb(204, 194, 182);
     display: flex;
