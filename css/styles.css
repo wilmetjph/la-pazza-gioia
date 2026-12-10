@@ -228,6 +228,7 @@ label.meal-hamburger {
 
 .hamburger-burger {
     background: transparent;
+    position: relative;
     width: 25px;
     height: 25px;
 }
