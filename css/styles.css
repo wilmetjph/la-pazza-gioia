@@ -239,6 +239,7 @@ label.meal-hamburger {
     width: 100%;
     height: 4px;
     background: rgb(69, 64, 61);
+    z-index: 100;
 }
 
 .cross:nth-child(1) {
