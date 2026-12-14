@@ -119,8 +119,7 @@ footer button {
     width: 90%;
     margin: 0 auto;
     position: fixed;
-    inset: 0;
-    top: 15px;
+    inset: 15px 0 auto;
 }
 
 #nav-largeScreen {
