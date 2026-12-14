@@ -619,4 +619,7 @@ label.meal-hamburger {
         gap: 15px;
         margin-bottom: 0;
     }
+    #vitrine {
+        background-size: contain;
+    }
 }
