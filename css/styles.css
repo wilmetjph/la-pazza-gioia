@@ -1,7 +1,6 @@
 * {
     margin: 0;
     padding: 0;
-    font-family: Raleway;
     font-weight: 200;
 }
 
@@ -38,7 +37,7 @@ nav ul li:hover {
     font-family: "bootstrap-icons";
 }
 
-a {
+a:not(.button) {
     text-decoration: none;
     color: rgb(245, 243, 237);
     cursor: pointer;
@@ -48,17 +47,18 @@ a {
     display: none;
 }
 
-button {
+.button {
     border: 2px solid rgb(245, 243, 237);
     font-size: 16px;
     padding: 15px;
     background-color: transparent;
     color: rgb(245, 243, 237);
+    text-decoration: none;
 }
 
-button:hover {
+.button:hover {
     background-color: rgb(245, 243, 237);
-    color: black;
+    color: rgb(69, 64, 61);
     cursor: pointer;
 }
 
@@ -88,17 +88,6 @@ footer h1 {
 
 #social-networks p{
     margin-bottom: 25px;
-}
-
-footer button {
-    border: 2px solid rgb(245, 243, 237);;
-    color: rgb(245, 243, 237);
-    font-size: 18px;
-    padding: 5px;
-    background-color: transparent;
-    width: 50%;
-    height: 50%;
-    margin: 0 auto;
 }
 
 /****** Index *****/
@@ -149,6 +138,23 @@ footer button {
 
 #description-container p {
     margin-bottom: 30px;
+}
+
+#book-large-screen{
+    display: flex;
+    border: 2px solid rgb(245, 243, 237);
+    font-size: 20px;
+    padding: 20px;
+    background-color: transparent;
+    color: rgb(245, 243, 237);
+    margin-bottom: 60px;
+    margin-top: 40px;
+}
+
+#book-large-screen:hover {
+    border: none;
+    color: rgb(39, 36, 34);
+    background-color: white;
 }
 
 #book-small-screen {
@@ -215,6 +221,10 @@ footer button {
     border-bottom: 2px solid grey;
 }
 
+.meal-title {
+    font-size: 1.5em;
+}
+
 .meal-toggle,
 .meal-details {
     display: none;
@@ -252,7 +262,7 @@ label.meal-hamburger {
     transition: transform 0.8s ease;
 }
 
-#nav-menu:has(.meal-toggle:checked) .cross:nth-child(2) {
+.nav-menu:has(.meal-toggle:checked) .cross:nth-child(2) {
     transform: rotate(0deg);
 }
 
@@ -320,16 +330,19 @@ label.meal-hamburger {
     width: 15%;
     margin: 0 auto;
     margin-top: 20px;
-    border: 2px solid black;
-    color: black;
+    border: 2px solid rgb(69, 64, 61);
+    color: rgb(69, 64, 61);
     font-size: 18px;
     padding: 5px;
     background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 #contact-button:hover {
     color: white;
-    background-color: black;
+    background-color: rgb(69, 64, 61);
 }
 
 #vitrine {
