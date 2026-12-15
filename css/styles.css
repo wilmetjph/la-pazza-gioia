@@ -505,7 +505,7 @@ label.meal-hamburger {
 
 @media (max-width: 800px) {
     #vitrine {
-        width: 500px;
+        height: 500px;
     }
     #nav-largeScreen
     {
