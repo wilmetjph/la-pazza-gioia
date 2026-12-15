@@ -350,7 +350,7 @@ label.meal-hamburger {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    height: 650px;
+    height: 850px;
 }
 
 #contact-horaires {
@@ -458,7 +458,7 @@ label.meal-hamburger {
 }
 
 .about-img {
-    height: 700px;
+    height: 1100px;
     width: 100%;
     object-fit: cover;
 }
@@ -469,6 +469,7 @@ label.meal-hamburger {
     align-content: center;
     width: 70%;
     margin: 0 auto;
+    font-size: 1.5em;
 }
 
 .about-description p {
@@ -496,7 +497,7 @@ label.meal-hamburger {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    height: 500px;
+    height: 650px;
 }
 
 /**********************
