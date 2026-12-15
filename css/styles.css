@@ -511,6 +511,9 @@ label.meal-hamburger {
     .about-img {
         height: 700px;
     }
+    .about-description {
+        font-size: 1.2em;
+    }
     #nav-largeScreen
     {
         display: none;
