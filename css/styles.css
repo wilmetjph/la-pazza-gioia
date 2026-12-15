@@ -506,7 +506,10 @@ label.meal-hamburger {
 
 @media (max-width: 800px) {
     #vitrine {
-        height: 500px;
+        height: 300px;
+    }
+    .about-img {
+        height: 700px;
     }
     #nav-largeScreen
     {
