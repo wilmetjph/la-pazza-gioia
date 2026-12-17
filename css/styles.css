@@ -350,7 +350,7 @@ label.meal-hamburger {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    height: clamp(300px, 50vw, 850px);
+    height: clamp(300px, 30vh, 850px);
 }
 
 #contact-horaires {
